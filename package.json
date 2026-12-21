@@ -24,6 +24,6 @@
     "@types/semver": "^7.8.0",
     "express-rate-limit": "^8.7.4",
     "mongodb-memory-server": "^11.4.0",
-    "typescript": "^7.0.2"
+    "typescript": "^7.1.2"
   }
 }
